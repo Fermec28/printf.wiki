@@ -1,5 +1,9 @@
 Errors codes
-| code  |         error              |   
+| code  |         error              |
+***
+   
 |-------|----------------------------|
+***
+
 |   98  |          No %              |
 |   99  |  wrong format after %      |
